@@ -1,0 +1,2 @@
+# A-Secure-Privacy-Preserving-E-Goverment-Framework-using-Blockchain-and-Artificial-Immunity-Technique
+This project combines Blockchain and Artificial Immune System techniques to build a secure, privacy-preserving e-Government framework. Blockchain ensures tamper-proof, decentralized data storage, while AIS detects anomalies and threats, enhancing the security, integrity, and trustworthiness of digital government services.
